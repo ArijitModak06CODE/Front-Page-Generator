@@ -1,0 +1,110 @@
+<header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <img class="brand-logo" src="/calcutta/calcutta-logo-96.png" alt="University of Calcutta logo" width="94" height="96" />
+          <div>
+            <p class="brand-title">University of Calcutta Front Page Generator</p>
+            <p class="brand-sub">University-format assignment front pages for CU students</p>
+          </div>
+        </div>
+        <nav class="top-nav"><span>Generator</span></nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="badge">Only for University of Calcutta students</p>
+        <h1>Your <span class="accent">University of Calcutta assignment front page</span>, exactly in university format</h1>
+        <p class="hero-text">
+          Roll number, registration number, paper code, stream and semester — put in your University of Calcutta
+          details and the A4 front page with the university logo builds itself, ready for submission.
+        </p>
+      </div>
+      <p class="script">made for CU, by a Utech student</p>
+    </section>
+
+    <main class="grid">
+      <section class="card">
+        <div class="card-head ch-details">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+          </div>
+          <div>
+            <h2><span class="t-full">Your University of Calcutta details</span><span class="t-short">Your details</span></h2>
+            <p class="hint"><span class="t-full">Exactly as printed on your University of Calcutta ID and registration slip.</span><span class="t-short">As printed on your ID.</span></p>
+          </div>
+          <button type="button" id="reset" class="btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            Reset
+          </button>
+        </div>
+
+        <fieldset>
+          <legend>STUDENT IDENTITY</legend>
+          <label class="field"><span>Student Name</span><input data-key="name" placeholder="Type Your Full Name" /></label>
+          <div class="two">
+            <label class="field"><span>CU Roll Number</span><input data-key="roll" placeholder="Enter Your Roll No" /></label>
+            <label class="field"><span>CU Registration Number</span><input data-key="regn" placeholder="Enter Your Registration Number" /></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>PAPER DETAILS</legend>
+          <div class="two">
+            <label class="field"><span>Paper / Subject Name</span><input data-key="subject" placeholder="What subject is this assignment for?" /></label>
+            <label class="field"><span>Paper / Subject Code</span><input data-key="subjectCode" placeholder="Enter the official paper code" /></label>
+          </div>
+          <div class="two">
+            <label class="field"><span>Page Title ( ASSIGNMENT / LAB ASSIGNMENT )</span><input data-key="title" /></label>
+            <label class="field"><span>Semester Line (Auto)</span><input id="term-line" readonly aria-readonly="true" /></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>COURSE &amp; STREAM</legend>
+          <label class="field"><span>Full Name of Course ( UPPERCASE )</span><input data-key="course" placeholder="Enter your course full name" /></label>
+          <div class="two">
+            <label class="field"><span>Stream (e.g. BCA, CSE, BBA…)</span><input data-key="stream" placeholder="Choose your academic stream" /></label>
+            <label class="field"><span>Semester (e.g. 1st, 2nd, 3rd…)</span><input data-key="semester" placeholder="enter your current semester" /></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>ACADEMIC SESSION &amp; UNIVERSITY</legend>
+          <div class="two">
+            <label class="field"><span>Year (e.g. 1st, 2nd, 3rd…)</span><input data-key="year" placeholder="Enter academic year" /></label>
+            <label class="field"><span>Academic Session (e.g. 2026-2027)</span><input data-key="session" placeholder="Enter academic session" /></label>
+          </div>
+          <label class="field"><span>University Full Name</span><input data-key="university" placeholder="Enter Your University Full Name" /></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>ASSIGNMENT SUBMITTED TO</legend>
+          <label class="field"><span>Course Instructor / Teacher&#39;s Name</span><input data-key="teacher" placeholder="Enter Course Instructor&#39;s Name" /></label>
+        </fieldset>
+
+        <p class="note">No generate button needed — the front page on the right updates as you type.</p>
+      </section>
+
+      <section class="card">
+        <div class="card-head ch-preview">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+          </div>
+          <div>
+            <h2><span class="t-full">University of Calcutta front page preview</span><span class="t-short">Preview</span></h2>
+            <p class="hint hint-preview">Single A4 portrait page with the university logo — print or download.</p>
+          </div>
+          <div class="actions">
+            <button type="button" id="print" class="btn">{{PRINT_ICON}}Print</button>
+            <button type="button" id="pdf" class="btn btn-pdf">{{DOWNLOAD_ICON}}PDF</button>
+          </div>
+        </div>
+
+        <div class="sheet-wrap">
+          <div class="print-sheet" id="sheet"></div>
+        </div>
+      </section>
+    </main>
+
+    {{FOOTER}}

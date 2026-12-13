@@ -1,0 +1,9 @@
+{
+  "name": "university-portal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Assignment front-page generators",
+  "dependencies": {
+    "nodemailer": "10.6.6"
+  }
+}

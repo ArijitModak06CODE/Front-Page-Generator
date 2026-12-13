@@ -1,0 +1,6 @@
+.portal-header{position:sticky;top:calc(-1 * (10px + clamp(50px,12vw,68px) + 7px));z-index:30;overflow:hidden;text-align:center;background:linear-gradient(115deg,#e8dec6 0%,#f6f0e1 38%,#eee3ca 62%,#f8f3e6 100%);border-bottom:1px solid #ddd0b0}
+.portal-header::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(90% 120% at 12% 135%,rgba(255,255,255,.8),transparent 60%),radial-gradient(70% 90% at 92% -25%,rgba(255,255,255,.6),transparent 55%)}
+.portal-brand{position:relative;display:inline-flex;flex-direction:column;align-items:center;gap:7px;padding:18px 20px 20px;text-decoration:none;color:#1f3b57}
+.portal-emblem{width:clamp(50px,12vw,68px);height:clamp(50px,12vw,68px);display:block;filter:drop-shadow(0 3px 6px rgba(120,84,20,.35))}
+.portal-brand strong{font-family:"Poppins","Inter",system-ui,sans-serif;font-size:clamp(18px,4.6vw,25px);font-weight:600;letter-spacing:.03em;text-transform:uppercase;line-height:1.15}
+.portal-brand span{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:clamp(13px,3.5vw,16.5px);font-weight:400;color:#3d3a36;line-height:1.3}
